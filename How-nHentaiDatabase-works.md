@@ -64,7 +64,8 @@ Disclaimer: Im not a professional programer (Im currently a 16 year old German).
 As you already read i build my program with Java Swing. I know it is very old and not very fast. But who cares. ¯\_(￣ｰ￣)_/¯  
 The good thing on Swing is that it is really old --> lots of tutorials for me. : )  
 Also Swing is highly customizable. I wrote for a lot components my own renderers so i can accomplish the desires look (Who needs a finished look and feel ; ) ).
-When you have Questions about my code or found a bug you can get in contact with me via the [Issues](https://github.com/PhilippBleimund/nHentaiDatabase/issues) or write me on [discord](https://discordapp.com/users/406540701762060318/).
+When you have Questions about my code or found a bug you can get in contact with me via the [Issues](https://github.com/PhilippBleimund/nHentaiDatabase/issues) or write me on [discord](https://discordapp.com/users/406540701762060318/).  
+
 To see all the classes and Methods you can simply go to [this](https://philippbleimund.github.io/) page.
 
 ## The updater
