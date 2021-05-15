@@ -1,7 +1,7 @@
 Table of Contends
 * [The data structure](#the-data-structure)
 * [The inside of the main program](#the-inside-of-the-main-program)
-* [The updater]
+* [The updater](#the-updater)
 
 ## The data structure
 nHentaiDatabase uses two separate folders. The more known one is the installation folder.  
@@ -48,7 +48,7 @@ shindol
 plan to read
 0
 10
-group, stockings, anal, schoolgirl uniform, nakadashi, blowjob, ahegao, incest, double penetration, dark skin, x-ray, impregnation, mind break, mmf threesome, pregnant, story arc, drugs, prostitution, piercing, blackmail, gyaru, deepthroat, snuff, already uploaded, vomit, full body tattoo, moral degeneration, 
+group 
 *-*
 </pre>
 Each row represents a column in the table.
@@ -62,4 +62,5 @@ The last file is a copy of the current running version of nHentaiDatabase.
 
 To see all the classes and Methods you can simply go to [this](https://philippbleimund.github.io/) page.
 
-<img src="">
+## The updater
+<img src="https://svgshare.com/i/XJv.svg">
