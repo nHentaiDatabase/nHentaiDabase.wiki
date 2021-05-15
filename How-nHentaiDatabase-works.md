@@ -59,3 +59,7 @@ Each row represents a column in the table.
 The last file is a copy of the current running version of nHentaiDatabase.  
 
 ## The inside of the main program
+
+To see all the classes and Methods you can simply go to [this](https://philippbleimund.github.io/) page.
+
+<img src="">
