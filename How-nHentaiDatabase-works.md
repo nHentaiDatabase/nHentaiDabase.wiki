@@ -63,4 +63,6 @@ The last file is a copy of the current running version of nHentaiDatabase.
 To see all the classes and Methods you can simply go to [this](https://philippbleimund.github.io/) page.
 
 ## The updater
+In the following diagram you can see the communication between the updater and nHentaiDatabase.
+
 <img src="https://svgshare.com/i/XJv.svg">
