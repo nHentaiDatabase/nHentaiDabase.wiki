@@ -1,0 +1,1 @@
+When you have Questions about my code or found a bug you can get in contact with me via the [Issues](https://github.com/PhilippBleimund/nHentaiDatabase/issues) or write me on [discord](https://discordapp.com/users/406540701762060318/).  
