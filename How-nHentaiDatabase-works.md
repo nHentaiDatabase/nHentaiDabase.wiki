@@ -59,7 +59,12 @@ Each row represents a column in the table.
 The last file is a copy of the current running version of nHentaiDatabase.  
 
 ## The inside of the main program
+Disclaimer: Im not a professional programer (Im currently a 16 year old German). I tried my best to create clean code but sadly my main class is a little messy (ca. 3570 lines). But my defense is that it takes around 2000 lines only to initialize all the swing components.
 
+As you already read i build my program with Java Swing. I know it is very old and not very fast. But who cares. ¯\_(￣ｰ￣)_/¯  
+The good thing on Swing is that it is really old --> lots of tutorials for me. : )  
+Also Swing is highly customizable. I wrote for a lot components my own renderers so i can accomplish the desires look (Who needs a finished look and feel ; ) ).
+When you have Questions about my code or found a bug you can 
 To see all the classes and Methods you can simply go to [this](https://philippbleimund.github.io/) page.
 
 ## The updater
