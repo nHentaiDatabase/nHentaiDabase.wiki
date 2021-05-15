@@ -18,7 +18,9 @@ The installer structure is following:
 1. Select the installation folder. Recomendet not to change it.  
    <sub>(Facts for nerds: The folder isnt 'C:\Program Files (x86)\nHentaiDatabase' because it needs admin privileges to edit files. So in the end 
    nHentaiDatabase count no update itself.)<sub>
-2. Next it will ask you if you want to install Java. [link]() to a more specific article about this topic, because it can get quite long.
+2. Next it will ask you if you want to install Java. [link]() to a more specific article about this topic, because it can get quite long.  
+3. You can choose if you want a desktop shortcut.  
+4. Click on install.  
 
 
 ### Linux with wizzard
@@ -28,6 +30,8 @@ The installer structure is following:
 ## Install manual
 
 ### Winodws manual
+Installing nHentaiDatabase maualy is only recomendet for advanced users.  
+First You 
 
 ### Linux manual
 
