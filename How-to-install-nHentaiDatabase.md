@@ -1,37 +1,42 @@
 # Table of contends
 
-* [Install with wizzard](#install-with-wizzard)  
+* [Install with wizard](#install-with-wizzard)  
   * [Windows](#windows-with-wizzard)  
   * [Linux](#linux-with-wizzard)  
-  * [MacOs](#macos-with-wizzard)  
+  * [MacOS](#macos-with-wizzard)  
 * [Install manual](#install-manual)
   * [Windows](#windows-manual)  
   * [Linux](#linux-manual)  
-  * [MacOs](#macos-manual)  
+  * [MacOS](#macos-manual)  
 
-## Install with wizzard
+## Install with wizard
 
-### Windows with wizzard
-To install nHentaiDatabase on Windows with the installation wizzard you first need to download the [latest](https://github.com/PhilippBleimund/nHentaiDatabase/releases/latest/) version of the installer.  
-Then you start the application by rightclick-->run or simply double click the file.  
+### Windows with wizard
+To install nHentaiDatabase on Windows with the installation wizard you first need to download the [latest](https://github.com/PhilippBleimund/nHentaiDatabase/releases/latest/) version of the installer.  
+Then you start the application by right click-->run or simply double click the file.  
 The installer structure is following:  
-1. Select the installation folder. Recomendet not to change it.  
-   <sub>(Facts for nerds: The folder isnt 'C:\Program Files (x86)\nHentaiDatabase' because it needs admin privileges to edit files. So in the end 
+1. Select the installation folder. Recommended not to change it.  
+   <sub>(Facts for nerds: The folder isn't 'C:\Program Files (x86)\nHentaiDatabase' because it needs admin privileges to edit files. So in the end 
    nHentaiDatabase count no update itself.)<sub>
 2. Next it will ask you if you want to install Java. [link]() to a more specific article about this topic, because it can get quite long.  
 3. You can choose if you want a desktop shortcut.  
 4. Click on install.  
 
 
-### Linux with wizzard
+### Linux with wizard
 
-### MacOs with wizzard
+### MacOS with wizard
 
 ## Install manual
 
-### Winodws manual
-Installing nHentaiDatabase maualy is only recomendet for advanced users.  
-First You 
+### Windows manual
+Installing nHentaiDatabase manually is only recommended for advanced users.  
+First you need to download the folowing Files:  
+* nHentaiDatabase.jar (The main Programm)
+* updater.jar (The program that updates nHentaiDatabase)
+* Optional: jre15.zip
+
+All files have to be placed in the same folder. What folder it is is doesn't matter.
 
 ### Linux manual
 
